@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: notebook-frontend
-  version: "7.6.6"
+  version: "7.7.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: a61d3d8d0cda17405552eae035be576e4a3f0e209716e60d7d411aecbbc2d857
+  sha256: e9b5747c1d9d7dbe2ef3dae212251e8d035afdaed433258135809165a3007f75
 
 build:
   number: 0
@@ -24,7 +24,7 @@ requirements:
     - python ${{ python_min }}.*
   run:
     - python >=${{ python_min }}
-    - jupyterlab-js =4.6.6
+    - jupyterlab-js =4.7.0
 
 tests:
   - python:
